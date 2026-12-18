@@ -1,0 +1,3040 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Manrope",
+      "displayFontFamily": "Manrope",
+      "serifFontFamily": "Caveat"
+    },
+    "Footer": {
+      "logo": "/main logo/agrarium-logo-white.png",
+      "logoAlt": "Agrarium Organic Farms",
+      "brandName": "Agrarium",
+      "taglineWhite": "Cultivating honest harvests and sustainable farming traditions since 1956.",
+      "taglineAccent": "Fresh from our fields to your table.",
+      "quickLinksTitle": "Main Menu",
+      "quickLinks": [
+        {
+          "id": "flink-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "flink-about",
+          "label": "About Us",
+          "href": "/about"
+        },
+        {
+          "id": "flink-crops",
+          "label": "Crops",
+          "href": "/crops"
+        },
+        {
+          "id": "flink-team",
+          "label": "Our Team",
+          "href": "/team"
+        },
+        {
+          "id": "flink-facilities",
+          "label": "Facilities",
+          "href": "/facilities"
+        },
+        {
+          "id": "flink-wholesale",
+          "label": "Wholesale",
+          "href": "/wholesale"
+        },
+        {
+          "id": "flink-gallery",
+          "label": "Gallery",
+          "href": "/gallery"
+        },
+        {
+          "id": "flink-blog",
+          "label": "Blog",
+          "href": "/blog"
+        },
+        {
+          "id": "flink-faq",
+          "label": "FAQs",
+          "href": "/faq"
+        },
+        {
+          "id": "flink-contact",
+          "label": "Contact Us",
+          "href": "/contact"
+        },
+        {
+          "id": "flink-privacy",
+          "label": "Privacy Policy",
+          "href": "/privacy-policy"
+        },
+        {
+          "id": "flink-terms",
+          "label": "Terms & Conditions",
+          "href": "/terms"
+        },
+        {
+          "id": "flink-disclaimer",
+          "label": "Disclaimer",
+          "href": "/disclaimer"
+        },
+        {
+          "id": "flink-sitemap",
+          "label": "Sitemap",
+          "href": "/sitemap"
+        }
+      ],
+      "addressTitle": "Contact Info",
+      "address": "123 Main St, New York, NY, USA",
+      "emailTitle": "Email Us",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "phoneTitle": "Call Us",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "socialLinks": [
+        {
+          "id": "soc-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "soc-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "soc-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        },
+        {
+          "id": "soc-li",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        }
+      ],
+      "copyrightPrefix": "Copyright © 2026 ",
+      "copyrightBrand": "Agrarium",
+      "copyrightSuffix": ". All Rights Reserved.",
+      "copyright": "Copyright © 2026 Agrarium. All Rights Reserved.",
+      "poweredByPrefix": "| Powered By ",
+      "poweredByLabel": "Lestow",
+      "poweredByUrl": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "Agriculture": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "AgricultureHeader2": {
+              "logo": "/main logo/agrarium-logo.png",
+              "logoAlt": "Agrarium Organic Farms",
+              "brandName": "Agrarium",
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/contact",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-about-menu",
+                  "label": "About Us",
+                  "href": "/about",
+                  "children": [
+                    {
+                      "id": "nav-about",
+                      "label": "About Us",
+                      "href": "/about"
+                    },
+                    {
+                      "id": "nav-team",
+                      "label": "Our Team",
+                      "href": "/team"
+                    },
+                    {
+                      "id": "nav-certifications",
+                      "label": "Certifications",
+                      "href": "/certifications"
+                    },
+                    {
+                      "id": "nav-facilities",
+                      "label": "Facilities",
+                      "href": "/facilities"
+                    },
+                    {
+                      "id": "nav-soil",
+                      "label": "Soil Testing",
+                      "href": "/soil-testing"
+                    },
+                    {
+                      "id": "nav-careers",
+                      "label": "Careers",
+                      "href": "/careers"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-farming",
+                  "label": "Farming",
+                  "href": "/crops",
+                  "children": [
+                    {
+                      "id": "nav-crops",
+                      "label": "Crops",
+                      "href": "/crops"
+                    },
+                    {
+                      "id": "nav-wholesale",
+                      "label": "Wholesale",
+                      "href": "/wholesale"
+                    },
+                    {
+                      "id": "nav-calendar",
+                      "label": "Harvest Calendar",
+                      "href": "/harvest-calendar"
+                    },
+                    {
+                      "id": "nav-workshops",
+                      "label": "Workshops",
+                      "href": "/workshops"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-resources",
+                  "label": "Resources",
+                  "href": "/resources",
+                  "children": [
+                    {
+                      "id": "nav-guides",
+                      "label": "Farming Guides",
+                      "href": "/resources"
+                    },
+                    {
+                      "id": "nav-faq",
+                      "label": "FAQs",
+                      "href": "/faq"
+                    }
+                  ]
+                },
+                {
+                  "id": "nav-gallery",
+                  "label": "Gallery",
+                  "href": "/gallery"
+                },
+                {
+                  "id": "nav-blog",
+                  "label": "Blog",
+                  "href": "/blog"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureHero": {
+          "variants": {
+            "AgricultureHero2": {
+              "videoLabel": "Our Story",
+              "videoHref": "/about",
+              "scrollLabel": "Scroll to About",
+              "scrollTarget": "/about",
+              "slides": [
+                {
+                  "id": "slide-harvest",
+                  "title": "Harvest",
+                  "subtitle": "Grown with patience, cared for by local hands, and harvested at peak ripeness.",
+                  "ctaLabel": "Explore Crops",
+                  "ctaHref": "/crops",
+                  "image": "/agrarium/agr-hero-vineyard-v2.jpg",
+                  "imageAlt": "Sunlit vineyard rows across rolling hills at harvest"
+                },
+                {
+                  "id": "slide-vegetables",
+                  "title": "Organic Crops",
+                  "subtitle": "Crisp seasonal vegetables and orchard fruits picked fresh every morning.",
+                  "ctaLabel": "Explore Crops",
+                  "ctaHref": "/crops",
+                  "image": "/agrarium/agr-hero-vegetables-v2.jpg",
+                  "imageAlt": "Freshly harvested tomatoes, carrots, and greens in wooden crates"
+                },
+                {
+                  "id": "slide-wheat",
+                  "title": "Pure Grain",
+                  "subtitle": "Golden wheat and heritage cereals cultivated in healthy, chemical-free soil.",
+                  "ctaLabel": "Our Farm",
+                  "ctaHref": "/about",
+                  "image": "/agrarium/agr-hero-wheat-v2.jpg",
+                  "imageAlt": "Golden ripe wheat field in warm afternoon sunlight"
+                }
+              ]
+            }
+          }
+        },
+        "AgriculturePartnersBottom": {
+          "variants": {
+            "AgriculturePartnersBottom2": {
+              "eyebrow": "Partners & Clients",
+              "heading": "People Who Trust Us",
+              "items": [
+                {
+                  "id": "ptb-1",
+                  "logo": "/agrarium/partner-1-v2.png",
+                  "logoAlt": "Green Valley Est. 1968"
+                },
+                {
+                  "id": "ptb-2",
+                  "logo": "/agrarium/partner-2-v2.png",
+                  "logoAlt": "Harvest Mill Stone Ground Grains"
+                },
+                {
+                  "id": "ptb-3",
+                  "logo": "/agrarium/partner-3-v2.png",
+                  "logoAlt": "Oakridge Orchards"
+                },
+                {
+                  "id": "ptb-4",
+                  "logo": "/agrarium/partner-4-v2.png",
+                  "logoAlt": "Sunfield Dairy and Farm"
+                },
+                {
+                  "id": "ptb-5",
+                  "logo": "/agrarium/partner-5-v2.png",
+                  "logoAlt": "Meadowbrook Agri Supply"
+                },
+                {
+                  "id": "ptb-6",
+                  "logo": "/agrarium/partner-6-v2.png",
+                  "logoAlt": "Pure Harvest Organic Guild"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureAboutPageIntro": {
+          "variants": {
+            "AgricultureAboutPageIntro2": {
+              "eyebrow": "About Farming",
+              "heading": "Awesome work with Agrarium Company",
+              "leadParagraph": "Since 1956, our family-operated estate has cultivated heritage grains, seasonal vegetables, and orchard fruits with steady care for the land.",
+              "bodyParagraph": "We rotate cover crops, enrich soil with natural farm compost, and harvest at peak ripeness so every delivery reaches local markets and partner kitchens fresh from the field.",
+              "image": "/agrarium/agr-hero-wheat-v2.jpg",
+              "imageAlt": "Golden wheat field at Agrarium estate",
+              "stats": [
+                {
+                  "id": "ab-st-1",
+                  "value": "200k",
+                  "label": "Tons of Harvest"
+                },
+                {
+                  "id": "ab-st-2",
+                  "value": "100+",
+                  "label": "Types of Products"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureHarvestStatement": {
+          "variants": {
+            "AgricultureHarvestStatement2": {
+              "sideLabel": "Agrarium EST 1956",
+              "headlineLine1": "45 years of experience",
+              "headlineLine2": "in growing Harvest",
+              "image": "/agrarium/agr-hero-vineyard-v2.jpg"
+            }
+          }
+        },
+        "AgricultureAboutUs": {
+          "variants": {
+            "AgricultureAboutUs2": {
+              "eyebrow": "About Agrarium",
+              "heading": "We harvest a large crop of wheat & sunflowers",
+              "ctaLabel": "Explore Facilities",
+              "ctaHref": "/facilities",
+              "leadParagraph": "Since 1956, our family-run estate has focused on soil stewardship, crop rotation, and honest food grown without shortcuts.",
+              "bodyParagraph": "Every season begins with preparing rich compost, testing soil moisture, and planting heritage seeds suited to our valley climate. From golden cereal fields to shaded fruit orchards, we work alongside local growers to deliver dependable harvests year after year.",
+              "signatureName": "Andy Collins",
+              "signatureRole": "Andy Collins, Agrarium Farms"
+            }
+          }
+        },
+        "AgricultureCategories": {
+          "variants": {
+            "AgricultureCategories2": {
+              "watermark": "Agrarium",
+              "items": [
+                {
+                  "id": "cat-cereals",
+                  "title": "Cereals & Grains",
+                  "scriptLabel": "Cereals",
+                  "image": "/agrarium/agr-cat-cereals-v2.jpg",
+                  "imageAlt": "Golden wheat and barley ears in sunlight",
+                  "href": "/crops"
+                },
+                {
+                  "id": "cat-gardening",
+                  "title": "Orchard & Garden",
+                  "scriptLabel": "Gardening",
+                  "image": "/agrarium/agr-cat-gardening-v2.jpg",
+                  "imageAlt": "Manicured green garden rows and fruit trees",
+                  "href": "/facilities"
+                },
+                {
+                  "id": "cat-livestock",
+                  "title": "Pasture & Livestock",
+                  "scriptLabel": "Livestock",
+                  "image": "/agrarium/agr-blog-farming-v2.jpg",
+                  "imageAlt": "Farm tractor working along green pasture fields",
+                  "href": "/soil-testing"
+                },
+                {
+                  "id": "cat-vegetables",
+                  "title": "Vegetables & Fruits",
+                  "scriptLabel": "Fresh Produce",
+                  "image": "/agrarium/agr-blog-vegetables-v2.jpg",
+                  "imageAlt": "Crates of freshly picked farm vegetables",
+                  "href": "/crops"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureBenefitsDark": {
+          "variants": {
+            "AgricultureBenefitsDark2": {
+              "eyebrow": "Benefits",
+              "heading": "Awesome work with Agrarium Company",
+              "description": "We combine practical field experience with clean irrigation and responsible land management so every crop reaches peak flavor and nutrition.",
+              "image": "/agrarium/agr-cat-gardening-v2.jpg",
+              "imageAlt": "Sunlit orchard rows and green farm beds",
+              "ctaLabel": "Explore Facilities",
+              "ctaHref": "/facilities",
+              "features": [
+                {
+                  "id": "bf-1",
+                  "icon": "FaTractor",
+                  "title": "Modern Field Care",
+                  "description": "Precision soil tilling and gentle harvesting protect topsoil structure."
+                },
+                {
+                  "id": "bf-2",
+                  "icon": "FaWheatAwn",
+                  "title": "Selected Seeds",
+                  "description": "Non-GMO heritage grains chosen for natural resilience and taste."
+                },
+                {
+                  "id": "bf-3",
+                  "icon": "FaAppleWhole",
+                  "title": "Daily Freshness",
+                  "description": "Sorted and packed right at the farm gate for local markets."
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureExperience": {
+          "variants": {
+            "AgricultureExperience2": {
+              "eyebrow": "Benefits",
+              "heading": "Practical Methods for Lasting Harvests",
+              "description": "Healthy harvests start long before planting day. Our team monitors soil health, natural pollinators, and rainwater retention across every acre.",
+              "ctaLabel": "Explore Facilities",
+              "ctaHref": "/facilities",
+              "image": "/agrarium/agr-hero-wheat-v2.jpg",
+              "imageAlt": "Golden wheat field ready for summer harvest",
+              "statValue": "45",
+              "statLabel": "Years of Experience",
+              "checklist": [
+                {
+                  "id": "chk-1",
+                  "text": "Natural compost enrichment and seasonal crop rotation across all fields"
+                },
+                {
+                  "id": "chk-2",
+                  "text": "Drip-fed rainwater irrigation that conserves local groundwater"
+                },
+                {
+                  "id": "chk-3",
+                  "text": "Zero synthetic pesticides on orchard fruits and leafy vegetables"
+                }
+              ],
+              "videoEmbedUrl": "https://www.youtube.com/embed/WhOrIUlrnPo?autoplay=1&rel=0",
+              "videoTitle": "Sustainable Organic Farming & Harvest at Agrarium",
+              "closeLabel": "Close video"
+            }
+          }
+        },
+        "AgricultureProducts": {
+          "variants": {
+            "AgricultureProducts2": {
+              "eyebrow": "What we grow",
+              "heading": "Agrarium Fresh & Seasonal Harvest",
+              "ctaLabel": "Explore Crops",
+              "ctaHref": "/crops",
+              "prevLabel": "Previous crops",
+              "nextLabel": "Next crops",
+              "stats": [
+                {
+                  "id": "st-1",
+                  "value": "200k",
+                  "label": "Tons of Harvest"
+                },
+                {
+                  "id": "st-2",
+                  "value": "500+",
+                  "label": "Happy Clients"
+                }
+              ],
+              "items": [
+                {
+                  "id": "prod-1",
+                  "category": "Fruits",
+                  "title": "Fresh Orchard Peach",
+                  "description": "Sun-ripened freestone peaches picked by hand in early morning.",
+                  "image": "/agrarium/agr-prod-peach-v2.jpg",
+                  "imageAlt": "Fresh ripe peaches in woven basket"
+                },
+                {
+                  "id": "prod-2",
+                  "category": "Cereals",
+                  "title": "Golden Heritage Wheat",
+                  "description": "Stone-milled whole wheat and rolled oats from dryland fields.",
+                  "image": "/agrarium/agr-prod-cereals-v2.jpg",
+                  "imageAlt": "Golden wheat and oat grains in burlap sack"
+                },
+                {
+                  "id": "prod-3",
+                  "category": "Vegetables",
+                  "title": "Harvest Crate Mix",
+                  "description": "Vine tomatoes, sweet carrots, and crisp greens packed same-day.",
+                  "image": "/agrarium/agr-blog-vegetables-v2.jpg",
+                  "imageAlt": "Wooden crates of freshly harvested farm vegetables"
+                },
+                {
+                  "id": "prod-4",
+                  "category": "Citrus",
+                  "title": "Sweet Mandarins",
+                  "description": "Juicy, easy-peel orchard mandarins grown in warm hillside rows.",
+                  "image": "/agrarium/agr-gal-mandarins-v2.jpg",
+                  "imageAlt": "Ripe mandarins on sunlit orchard branch"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureCropHighlights": {
+          "variants": {
+            "AgricultureCropHighlights2": {
+              "eyebrow": "We grow for you",
+              "heading": "Best Crops in Season",
+              "ctaLabel": "View Harvest Gallery",
+              "ctaHref": "/gallery",
+              "items": [
+                {
+                  "id": "crop-1",
+                  "title": "Green Broccoli",
+                  "description": "Tender, tight-headed broccoli grown in cool valley soil.",
+                  "image": "/agrarium/agr-crop-broccoli-v2.jpg",
+                  "imageAlt": "Botanical illustration of fresh green broccoli"
+                },
+                {
+                  "id": "crop-2",
+                  "title": "Crispy Cabbage",
+                  "description": "Sweet layered green cabbage ideal for fresh slaws and roasting.",
+                  "image": "/agrarium/agr-crop-cabbage-v2.jpg",
+                  "imageAlt": "Botanical illustration of fresh green cabbage"
+                },
+                {
+                  "id": "crop-3",
+                  "title": "Orchard Peaches",
+                  "description": "Fragrant summer peaches with natural sweetness and soft skin.",
+                  "image": "/agrarium/agr-prod-peach-v2.jpg",
+                  "imageAlt": "Fresh ripe orchard peaches"
+                },
+                {
+                  "id": "crop-4",
+                  "title": "Heritage Cereals",
+                  "description": "Nutty whole wheat and oats cleaned and bagged at our mill.",
+                  "image": "/agrarium/agr-prod-cereals-v2.jpg",
+                  "imageAlt": "Golden wheat and oat grains"
+                },
+                {
+                  "id": "crop-5",
+                  "title": "Vineyard Grapes",
+                  "description": "Deep purple table grapes ripened under late-summer sun.",
+                  "image": "/agrarium/agr-gal-grapes-v2.jpg",
+                  "imageAlt": "Dark purple grapes on the vine"
+                },
+                {
+                  "id": "crop-6",
+                  "title": "Root & Leaf Mix",
+                  "description": "Daily selection of carrots, tomatoes, and crisp field greens.",
+                  "image": "/agrarium/agr-hero-vegetables-v2.jpg",
+                  "imageAlt": "Fresh harvested vegetables in wooden crates"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureGallery": {
+          "variants": {
+            "AgricultureGallery2": {
+              "watermark": "Gallery",
+              "eyebrow": "Awesome Gallery",
+              "heading": "Gallery of our Products",
+              "ctaLabel": "See gallery",
+              "ctaHref": "/gallery",
+              "prevLabel": "Previous image",
+              "nextLabel": "Next image",
+              "closeLabel": "Close lightbox",
+              "items": [
+                {
+                  "id": "gal-1",
+                  "category": "Fruits",
+                  "title": "Juicy Mandarins",
+                  "image": "/agrarium/agr-gal-mandarins-v2.jpg",
+                  "imageAlt": "Ripe mandarins hanging on sunlit branch"
+                },
+                {
+                  "id": "gal-2",
+                  "category": "Vineyard",
+                  "title": "Awesome Grapes",
+                  "image": "/agrarium/agr-gal-grapes-v2.jpg",
+                  "imageAlt": "Purple vineyard grapes in golden light"
+                },
+                {
+                  "id": "gal-3",
+                  "category": "Orchard",
+                  "title": "Summer Peaches",
+                  "image": "/agrarium/agr-prod-peach-v2.jpg",
+                  "imageAlt": "Fresh peaches in woven basket"
+                },
+                {
+                  "id": "gal-4",
+                  "category": "Vegetables",
+                  "title": "Morning Harvest",
+                  "image": "/agrarium/agr-blog-vegetables-v2.jpg",
+                  "imageAlt": "Fresh organic vegetables in wooden crates"
+                },
+                {
+                  "id": "gal-5",
+                  "category": "Cereals",
+                  "title": "Golden Wheat Ears",
+                  "image": "/agrarium/agr-cat-cereals-v2.jpg",
+                  "imageAlt": "Golden wheat and barley ears in sunlight"
+                },
+                {
+                  "id": "gal-6",
+                  "category": "Vineyard",
+                  "title": "Sunset Terraces",
+                  "image": "/agrarium/agr-hero-vineyard-v2.jpg",
+                  "imageAlt": "Sunlit vineyard rows across rolling hills"
+                },
+                {
+                  "id": "gal-7",
+                  "category": "Orchards",
+                  "title": "Garden Rows",
+                  "image": "/agrarium/agr-cat-gardening-v2.jpg",
+                  "imageAlt": "Manicured green garden rows and orchard trees"
+                },
+                {
+                  "id": "gal-8",
+                  "category": "Grain Mill",
+                  "title": "Heritage Grains",
+                  "image": "/agrarium/agr-prod-cereals-v2.jpg",
+                  "imageAlt": "Golden wheat and oat grains in burlap sack"
+                },
+                {
+                  "id": "gal-9",
+                  "category": "Fields",
+                  "title": "Summer Wheat",
+                  "image": "/agrarium/agr-hero-wheat-v2.jpg",
+                  "imageAlt": "Golden ripe wheat field in afternoon sun"
+                },
+                {
+                  "id": "gal-10",
+                  "category": "Irrigation",
+                  "title": "Solar Drip Lines",
+                  "image": "/agrarium/agr-fac-irrigation-v2.jpg",
+                  "imageAlt": "Solar-powered drip irrigation in green crop rows"
+                },
+                {
+                  "id": "gal-11",
+                  "category": "Glasshouse",
+                  "title": "Seedling Benches",
+                  "image": "/agrarium/agr-fac-greenhouse-v2.jpg",
+                  "imageAlt": "Bright glasshouse with young green seedlings"
+                },
+                {
+                  "id": "gal-12",
+                  "category": "Soil Care",
+                  "title": "Field Soil Audit",
+                  "image": "/agrarium/agr-soil-sampling-v2.jpg",
+                  "imageAlt": "Hands collecting dark topsoil sample"
+                }
+              ],
+              "loadMoreLabel": "Load More",
+              "noMoreLabel": "No More Images"
+            }
+          }
+        },
+        "AgricultureTestimonials": {
+          "variants": {
+            "AgricultureTestimonials2": {
+              "eyebrow": "Testimonials",
+              "heading": "People Say About Agrarium",
+              "items": [
+                {
+                  "id": "testi-1",
+                  "quote": "We have sourced our seasonal grains and orchard fruit from Agrarium for over eight years. Every delivery arrives clean, fragrant, and consistently fresh from the field.",
+                  "author": "Andy Collins",
+                  "role": "Founder, Valley Grocer Co.",
+                  "image": "/agrarium/agr-team-andy-v2.jpg",
+                  "imageAlt": "Andy Collins portrait"
+                },
+                {
+                  "id": "testi-2",
+                  "quote": "Their commitment to chemical-free soil care shows in the flavor of their tomatoes and peaches. Our restaurant guests notice the difference right away.",
+                  "author": "Clara Bennett",
+                  "role": "Head Chef, Oak & Hearth",
+                  "image": "/agrarium/agr-team-clara-v2.jpg",
+                  "imageAlt": "Clara Bennett portrait"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureBlog": {
+          "variants": {
+            "AgricultureBlog2": {
+              "eyebrow": "Blog & News",
+              "heading": "From the Blog",
+              "ctaLabel": "More posts",
+              "ctaHref": "/blog",
+              "posts": [
+                {
+                  "id": "blog-1",
+                  "category": "Farming",
+                  "date": "October 14, 2026",
+                  "author": "Agrarium Team",
+                  "title": "Preparing Autumn Cover Crops for Healthier Spring Soil",
+                  "image": "/agrarium/agr-blog-farming-v2.jpg",
+                  "imageAlt": "Tractor cultivating sunlit crop rows",
+                  "href": "/blog/post-cover-crops"
+                },
+                {
+                  "id": "blog-2",
+                  "category": "Vegetables",
+                  "date": "October 02, 2026",
+                  "author": "Agrarium Team",
+                  "title": "How Morning Picking Preserves Crispness in Leafy Greens",
+                  "image": "/agrarium/agr-blog-vegetables-v2.jpg",
+                  "imageAlt": "Wooden crates of freshly picked farm vegetables",
+                  "href": "/blog/post-morning-picking"
+                },
+                {
+                  "id": "blog-3",
+                  "category": "Vineyard",
+                  "date": "September 19, 2026",
+                  "author": "Agrarium Team",
+                  "title": "Late-Summer Vineyard Pruning and Harvest Notes",
+                  "image": "/agrarium/agr-hero-vineyard-v2.jpg",
+                  "imageAlt": "Vineyard rows at golden hour",
+                  "href": "/blog/post-vineyard-notes"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureContact": {
+          "variants": {
+            "AgricultureContact2": {
+              "eyebrow": "Contacts",
+              "heading": "Get in Touch",
+              "description": "Planning a wholesale produce order or want to visit the farm gate? Reach out to our team anytime.",
+              "addressLabel": "Location",
+              "address": "123 Main St, New York, NY, USA",
+              "phoneLabel": "Phone",
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "emailLabel": "Email",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "ctaLabel": "Send Message",
+              "ctaHref": "/contact",
+              "mapTitle": "Agrarium Farm Location Map",
+              "mapEmbedUrl": "https://maps.google.com/maps?q=123+Main+St,+New+York,+NY,+USA&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "AgricultureWhyChooseUs2": {
+              "eyebrow": "Why Agrarium",
+              "titleWhite": "Dependable Harvests,",
+              "titleAccent": "Season After Season",
+              "tagline": "Clean growing practices backed by decades of valley experience.",
+              "centerImage": "/agrarium/agr-cat-gardening-v2.jpg",
+              "centerImageAlt": "Sunlit orchard and garden rows at Agrarium",
+              "features": [
+                {
+                  "id": "wc-1",
+                  "icon": "contract",
+                  "title": "Traceable Lots",
+                  "description": "Every crate is tagged with harvest date and field block."
+                },
+                {
+                  "id": "wc-2",
+                  "icon": "clock",
+                  "title": "Morning Harvest",
+                  "description": "Picked at first light and cooled within two hours."
+                },
+                {
+                  "id": "wc-3",
+                  "icon": "equipment",
+                  "title": "Organic Standards",
+                  "description": "Clean compost, natural pest control, and crop rotation."
+                },
+                {
+                  "id": "wc-4",
+                  "icon": "app",
+                  "title": "Reliable Dispatch",
+                  "description": "Scheduled weekly deliveries for wholesale and CSA."
+                }
+              ],
+              "bullets": [
+                "Over 45 years of valley cultivation experience",
+                "Stone-milled heritage wheat and rolled oats",
+                "Hand-sorted orchard peaches, pears, and mandarins",
+                "Dedicated cold-room storage for crisp greens"
+              ]
+            }
+          }
+        },
+        "Certifications": {
+          "variants": {
+            "AgricultureCertifications2": {
+              "eyebrow": "Quality Standards",
+              "titleWhite": "Organic",
+              "titleAccent": "Certifications",
+              "subtitle": "Audited organic and soil-stewardship practices across every field.",
+              "ctaLabel": "View All Certifications",
+              "ctaHref": "/certifications",
+              "detailCtaLabel": "Read Standard",
+              "image": "/agrarium/agr-hero-wheat-v2.jpg",
+              "imageAlt": "Agrarium certified organic wheat fields",
+              "partners": [
+                {
+                  "id": "cert-usda",
+                  "name": "National Organic Guild",
+                  "shortCode": "USDA",
+                  "category": "Organic Crop Standard",
+                  "recognition": "Annual Field Audit",
+                  "description": "Verified chemical-free soil and seed handling across all vegetable and orchard blocks.",
+                  "websiteLabel": "View Standard",
+                  "overview": "Every Agrarium field block undergoes yearly soil, seed, and input verification to ensure zero synthetic pesticides or herbicides.",
+                  "approvedStreams": [
+                    "Heritage Cereals",
+                    "Seasonal Vegetables",
+                    "Orchard Stone Fruit"
+                  ],
+                  "verificationSteps": [
+                    "Annual third-party soil audit",
+                    "Seed lot purity documentation",
+                    "Buffer zone pollinator inspection"
+                  ],
+                  "logo": "/agrarium/cert-organic-v2.jpg"
+                },
+                {
+                  "id": "cert-gap",
+                  "name": "Valley Farm Food Safety",
+                  "shortCode": "GAP",
+                  "category": "Post-Harvest Handling",
+                  "recognition": "Good Agricultural Practices",
+                  "description": "Clean post-harvest washing, cold-chain packing, and full lot traceability.",
+                  "websiteLabel": "View Standard",
+                  "overview": "From dawn harvest to cold-room dispatch, every crate is washed with tested water and tagged with harvest lot records.",
+                  "approvedStreams": [
+                    "Cold-Room Greens",
+                    "Packed Crates",
+                    "Direct Kitchen Supply"
+                  ],
+                  "verificationSteps": [
+                    "Daily water quality logs",
+                    "Sanitized harvest crates",
+                    "Lot-level dispatch tracking"
+                  ],
+                  "logo": "/agrarium/cert-gap-v2.jpg"
+                },
+                {
+                  "id": "cert-regen",
+                  "name": "Soil Health Alliance",
+                  "shortCode": "REGEN",
+                  "category": "Regenerative Stewardship",
+                  "recognition": "Cover Crop Partner",
+                  "description": "Annual cover cropping and low-till cultivation to build organic topsoil.",
+                  "websiteLabel": "View Standard",
+                  "overview": "We plant crimson clover and winter rye between cash crops to protect topsoil and nourish earthworms naturally.",
+                  "approvedStreams": [
+                    "Cover Cropping",
+                    "Compost Enrichment",
+                    "Rainwater Drip Care"
+                  ],
+                  "verificationSteps": [
+                    "Soil organic matter testing",
+                    "Low-till field logs",
+                    "Pollinator hedgerow upkeep"
+                  ],
+                  "logo": "/agrarium/cert-regen-v2.jpg"
+                },
+                {
+                  "id": "cert-water",
+                  "name": "Watershed Conservation Council",
+                  "shortCode": "WATER",
+                  "logo": "/agrarium/cert-water-v2.jpg",
+                  "category": "Water & Pollinator Care",
+                  "recognition": "Eco Watershed Audit",
+                  "description": "Granted for closed-loop rainwater drip irrigation and native bee hedgerows.",
+                  "websiteLabel": "View Standard",
+                  "overview": "Winter rainwater ponds supply drip-fed orchard rows while wildflower borders shelter native pollinators.",
+                  "approvedStreams": [
+                    "Rainwater Drip Irrigation",
+                    "Bee Hedgerows",
+                    "Zero Neonicotinoids"
+                  ],
+                  "verificationSteps": [
+                    "Annual pond & drip audit",
+                    "Pollinator strip survey",
+                    "Runoff water testing"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "GalleryPage": {
+          "variants": {
+            "AgricultureGalleryPage2": {
+              "eyebrow": "Harvest Photos",
+              "title": "Farm",
+              "titleAccent": "Gallery",
+              "bgImage": "/agrarium/agr-cat-gardening-v2.jpg",
+              "bgImageAlt": "Gallery at Agrarium Farms",
+              "paths": [
+                {
+                  "id": "p-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "p-curr",
+                  "label": "Gallery"
+                }
+              ],
+              "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "AgricultureFaq2": {
+              "eyebrow": "Common Questions",
+              "titleWhite": "Farm",
+              "titleAccent": "FAQs",
+              "subtitle": "Answers about our growing methods, wholesale orders, and seasonal harvests.",
+              "image": "/agrarium/agr-hero-vineyard-v2.jpg",
+              "imageAlt": "Agrarium vineyard rows",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "Do you use synthetic pesticides on your crops?",
+                  "answer": "No. We rely on crop rotation, beneficial insects, and natural compost teas to keep our fields balanced and chemical-free."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "How can local grocers or kitchens place wholesale orders?",
+                  "answer": "Reach out through our Contact page or call +1 00000 00000 to receive our weekly harvest sheet and delivery schedule."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Are farm visits open to the public?",
+                  "answer": "Yes, we host seasonal harvest open days and orchard tours. Check our Harvest Events page for upcoming dates."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "How are your grains stored after harvest?",
+                  "answer": "Our wheat and oats are cleaned, dried naturally, and stored in cool aerated bins before stone-milling to order."
+                }
+              ]
+            }
+          }
+        },
+        "AboutPage": {
+          "variants": {
+            "AgricultureAboutPage2": {
+              "banner": {
+                "eyebrow": "Our Heritage",
+                "title": "About",
+                "titleAccent": "Agrarium",
+                "bgImage": "/agrarium/agr-blog-farming-v2.jpg",
+                "bgImageAlt": "About Us at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "About Us"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "missionVision": [
+                {
+                  "id": "mv-mission",
+                  "title": "Our Mission",
+                  "description": "Deliver commercial-grade strength equipment and evidence-based coaching in an accessible, welcoming club.",
+                  "points": [
+                    "Coach-led technique over ego lifting",
+                    "Transparent month-to-month pricing",
+                    "Spotless, well-maintained training zones"
+                  ]
+                },
+                {
+                  "id": "mv-vision",
+                  "title": "Our Vision",
+                  "description": "Build a lifelong fitness community where beginners and competitive athletes train side by side.",
+                  "points": [
+                    "Measurable strength & body composition tracking",
+                    "24/7 accessibility for every schedule",
+                    "Continuous coach education and safety"
+                  ]
+                }
+              ],
+              "valuesTitle": "What Drives GymBase",
+              "valuesSubtitle": "Four non-negotiable standards on our training floor.",
+              "values": [
+                {
+                  "id": "cv-1",
+                  "title": "Consistency Over Intensity",
+                  "description": "Sustainable weekly habits beat short-lived burnout every time."
+                },
+                {
+                  "id": "cv-2",
+                  "title": "Form First",
+                  "description": "Every rep is coached for joint safety and long-term progression."
+                },
+                {
+                  "id": "cv-3",
+                  "title": "Zero Crowded Bottlenecks",
+                  "description": "Ample squat racks and capped class sizes mean you never wait to lift."
+                },
+                {
+                  "id": "cv-4",
+                  "title": "Community Accountability",
+                  "description": "Coaches know your name, your numbers, and your next milestone."
+                }
+              ]
+            }
+          }
+        },
+        "MissionVision": {
+          "variants": {
+            "AgricultureMissionVision2": {
+              "items": [
+                {
+                  "id": "mv-mission",
+                  "title": "Our Farming Mission",
+                  "description": "Cultivate honest, seasonal food using regenerative soil practices that leave every acre healthier than we found it.",
+                  "points": [
+                    "Compost-rich soil beds across all cereal and vegetable fields",
+                    "Zero synthetic pesticides on orchard fruits and leafy greens",
+                    "Direct farm-gate supply to local markets and partner kitchens"
+                  ]
+                },
+                {
+                  "id": "mv-vision",
+                  "title": "Our Long-Term Vision",
+                  "description": "Preserve heirloom seed varieties and water-wise irrigation so future generations can farm sustainably.",
+                  "points": [
+                    "Rainwater harvesting ponds supplying drip-fed orchard rows",
+                    "Pollinator-friendly hedgerows bordering every grain parcel",
+                    "Open harvest days welcoming families and partner growers"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "CoreValues": {
+          "variants": {
+            "AgricultureCoreValues2": {
+              "title": "What Guides Our Fields",
+              "subtitle": "Four everyday commitments that shape how we plant, tend, and harvest.",
+              "values": [
+                {
+                  "id": "cv-1",
+                  "title": "Living Soil First",
+                  "description": "We feed the soil with natural cover crops and aged farm compost before every planting."
+                },
+                {
+                  "id": "cv-2",
+                  "title": "Peak Ripeness",
+                  "description": "Fruits and vegetables are picked by hand at dawn rather than harvested early for long storage."
+                },
+                {
+                  "id": "cv-3",
+                  "title": "Water Stewardship",
+                  "description": "Drip irrigation and moisture sensors cut field water use while keeping roots healthy."
+                },
+                {
+                  "id": "cv-4",
+                  "title": "Local Partnerships",
+                  "description": "We work side by side with regional mills, grocers, and culinary teams."
+                }
+              ]
+            }
+          }
+        },
+        "CertificationsPage": {
+          "variants": {
+            "AgricultureCertificationsPage2": {
+              "banner": {
+                "eyebrow": "Standards",
+                "title": "Organic",
+                "titleAccent": "Certifications",
+                "bgImage": "/agrarium/agr-blog-vegetables-v2.jpg",
+                "bgImageAlt": "Certifications at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Certifications"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "verificationTitle": "Why Accreditations Matter",
+              "verificationSubtitle": "Every GymBase coach and piece of lifting equipment meets strict safety and performance benchmarks.",
+              "verificationPoints": [
+                "100% of head coaches hold NSCA, NASM, or ACE certifications",
+                "Annual CPR, AED, and first-aid compliance across all staff",
+                "Quarterly barbell, cable, and rack safety inspections"
+              ],
+              "backLabel": "Back to Certifications",
+              "streamsTitle": "Covered Training Areas",
+              "stepsTitle": "Verification Protocol",
+              "notFoundTitle": "Certification Not Found",
+              "notFoundSubtitle": "The requested accreditation record could not be located.",
+              "overviewTitle": "Audited Farming & Food Safety",
+              "overviewSubtitle": "Independent inspections verify our soil care, seed purity, and post-harvest handling."
+            }
+          }
+        },
+        "ClassesPage": {
+          "variants": {
+            "AgricultureClassesPage2": {
+              "banner": {
+                "eyebrow": "Seasonal Produce",
+                "title": "Crops &",
+                "titleAccent": "Orchards",
+                "bgImage": "/agrarium/agr-hero-vineyard-v2.jpg",
+                "bgImageAlt": "Crops & Orchards at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Crops & Orchards"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "filterAllLabel": "All Classes",
+              "applyButtonLabel": "Book This Class",
+              "backToProgramsLabel": "Back to All Classes",
+              "affiliationLabel": "Track",
+              "durationLabel": "Duration",
+              "eligibilityLabel": "Best For",
+              "highlightsTitle": "What You Will Do",
+              "careersTitle": "Expected Results",
+              "notFoundTitle": "Class Not Found",
+              "notFoundSubtitle": "The class you requested is not on our current roster.",
+              "introTitle": "Field-Grown Crops Across Every Season",
+              "introSubtitle": "Browse our core cereals, orchard fruits, and fresh market vegetables."
+            }
+          }
+        },
+        "TrainersPage": {
+          "variants": {
+            "AgricultureTrainersPage2": {
+              "banner": {
+                "eyebrow": "Our Team",
+                "title": "Farm",
+                "titleAccent": "Specialists",
+                "bgImage": "/agrarium/agr-hero-vegetables-v2.jpg",
+                "bgImageAlt": "Farm Specialists at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Farm Specialists"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "backLabel": "Back to Team",
+              "departmentLabel": "Department",
+              "experienceLabel": "Experience",
+              "officeHoursLabel": "Farm Hours",
+              "subjectsTitle": "Specialties",
+              "notFoundTitle": "Specialist Not Found",
+              "notFoundSubtitle": "This farm specialist profile could not be found.",
+              "introTitle": "The Hands Behind Every Harvest",
+              "introSubtitle": "Meet the growers and field specialists who care for our land year-round."
+            }
+          }
+        },
+        "ContactPage": {
+          "variants": {
+            "AgricultureContactPage2": {
+              "banner": {
+                "eyebrow": "Reach Out",
+                "title": "Contact",
+                "titleAccent": "Agrarium",
+                "bgImage": "/agrarium/agr-prod-cereals-v2.jpg",
+                "bgImageAlt": "Contact Us at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Contact Us"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "officeHoursTitle": "Farm Gate Hours",
+              "officeHours": "Mon – Sat: 7:00 AM – 5:30 PM",
+              "formEyebrow": "Write to Us",
+              "formTitle": "Send a Farm Inquiry",
+              "formSubtitle": "Questions about wholesale produce, seasonal CSA boxes, or visiting our estate? Send us a note.",
+              "nameLabel": "Full Name",
+              "namePlaceholder": "Your name",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "you@example.com",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "+1 00000 00000",
+              "messageLabel": "Message",
+              "messagePlaceholder": "Tell us what crops or quantities you are looking for...",
+              "submitLabel": "Send Message",
+              "successTitle": "Message Received",
+              "successMessage": "Thank you for contacting Agrarium. Our farm team will reply shortly.",
+              "helplineTitle": "Wholesale Desk",
+              "helplineNote": "Call +1 00000 00000 Mon–Sat for same-week farm crate and grain mill dispatch."
+            }
+          }
+        },
+        "TimetablePage": {
+          "variants": {
+            "AgricultureTimetablePage2": {
+              "banner": {
+                "eyebrow": "Seasonal Guide",
+                "title": "Harvest",
+                "titleAccent": "Calendar",
+                "bgImage": "/agrarium/agr-hero-wheat-v2.jpg",
+                "bgImageAlt": "Harvest Calendar at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Harvest Calendar"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "introTitle": "What Ripens Across Each Season",
+              "introSubtitle": "Plan your kitchen menus and wholesale orders around our natural harvest windows.",
+              "ctaLabel": "View Crops",
+              "ctaHref": "/crops",
+              "items": [
+                {
+                  "id": "harvest-calendar-1",
+                  "badge": "Spring",
+                  "meta": "March – May",
+                  "title": "Early Greens & Root Crops",
+                  "description": "Crisp cabbage, young carrots, radishes, and greenhouse herbs.",
+                  "image": "/agrarium/agr-cat-cereals-v2.jpg",
+                  "imageAlt": "Early Greens & Root Crops",
+                  "points": [
+                    "Fresh leafy greens",
+                    "Sweet spring onions",
+                    "Early broccoli heads"
+                  ]
+                },
+                {
+                  "id": "harvest-calendar-2",
+                  "badge": "Summer",
+                  "meta": "June – August",
+                  "title": "Stone Fruit, Corn & Wheat",
+                  "description": "Orchard peaches, vine tomatoes, sweet corn, and golden winter wheat.",
+                  "image": "/agrarium/agr-cat-gardening-v2.jpg",
+                  "imageAlt": "Stone Fruit, Corn & Wheat",
+                  "points": [
+                    "Hand-picked peaches",
+                    "Heritage grain harvest",
+                    "Vine-ripened tomatoes"
+                  ]
+                },
+                {
+                  "id": "harvest-calendar-3",
+                  "badge": "Autumn",
+                  "meta": "September – November",
+                  "title": "Grapes, Pumpkins & Citrus",
+                  "description": "Vineyard table grapes, sweet pumpkins, orchard pears, and mandarins.",
+                  "image": "/agrarium/agr-prod-peach-v2.jpg",
+                  "imageAlt": "Grapes, Pumpkins & Citrus",
+                  "points": [
+                    "Late-season grapes",
+                    "Storage pumpkins",
+                    "Freshly pressed mandarins"
+                  ]
+                },
+                {
+                  "id": "harvest-calendar-4",
+                  "badge": "Winter",
+                  "meta": "December – February",
+                  "title": "Milled Grains & Cover Crops",
+                  "description": "Stone-milled flour, rolled oats, and winter greenhouse greens.",
+                  "image": "/agrarium/agr-prod-cereals-v2.jpg",
+                  "imageAlt": "Milled Grains & Cover Crops",
+                  "points": [
+                    "Freshly milled wheat",
+                    "Cold-room root crops",
+                    "Orchard pruning care"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "FaqPage": {
+          "variants": {
+            "AgricultureFaqPage2": {
+              "eyebrow": "Questions",
+              "title": "Farm",
+              "titleAccent": "FAQs",
+              "bgImage": "/agrarium/agr-prod-peach-v2.jpg",
+              "bgImageAlt": "FAQs at Agrarium Farms",
+              "paths": [
+                {
+                  "id": "p-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "p-curr",
+                  "label": "FAQs"
+                }
+              ],
+              "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+            }
+          }
+        },
+        "BlogPage": {
+          "variants": {
+            "AgricultureBlogPage2": {
+              "banner": {
+                "eyebrow": "Farm Journal",
+                "title": "Blog &",
+                "titleAccent": "News",
+                "subtitle": "Seasonal field notes, orchard updates, and harvest stories from Agrarium.",
+                "bgImage": "/agrarium/agr-blog-farming-v2.jpg",
+                "bgImageAlt": "Agrarium Farm Journal",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Blog"
+                  }
+                ]
+              },
+              "homeEyebrow": "Blog & News",
+              "homeTitleWhite": "From the",
+              "homeTitleAccent": "Blog",
+              "homeSubtitle": "Seasonal field notes, orchard updates, and harvest stories from Agrarium.",
+              "viewAllLabel": "More posts",
+              "readMoreLabel": "Read Article",
+              "backLabel": "Back to Blog",
+              "takeawaysTitle": "Key Field Notes",
+              "moreArticlesTitle": "More Farm Stories",
+              "notFoundTitle": "Article Not Found",
+              "notFoundSubtitle": "This farm journal entry could not be found.",
+              "articles": [
+                {
+                  "id": "post-cover-crops",
+                  "category": "Farming",
+                  "date": "October 14, 2026",
+                  "readTime": "4 min read",
+                  "author": "Andy Collins",
+                  "title": "Preparing Autumn Cover Crops for Healthier Spring Soil",
+                  "excerpt": "Why planting clover and winter rye right after grain harvest protects topsoil and feeds spring roots.",
+                  "paragraphs": [
+                    "Once the summer wheat is off the field, we immediately seed a mix of crimson clover and winter rye. Cover crops shield bare earth from heavy autumn rains and hold nutrients in the root zone.",
+                    "Come early spring, those green shoots are gently turned into the upper soil layer, feeding earthworms and building natural moisture retention before vegetable beds are shaped."
+                  ],
+                  "takeaways": [
+                    "Shields topsoil from winter rain",
+                    "Adds natural nitrogen via clover",
+                    "Improves spring moisture retention"
+                  ],
+                  "image": "/agrarium/agr-blog-farming-v2.jpg",
+                  "alt": "Tractor cultivating sunlit crop rows"
+                },
+                {
+                  "id": "post-morning-picking",
+                  "category": "Vegetables",
+                  "date": "October 02, 2026",
+                  "readTime": "3 min read",
+                  "author": "Marcus Reid",
+                  "title": "How Morning Picking Preserves Crispness in Leafy Greens",
+                  "excerpt": "Harvesting before the sun climbs high keeps natural plant sugars and crisp leaf texture intact.",
+                  "paragraphs": [
+                    "Our vegetable crew heads into the rows at first light when leaves are cool and hydrated. Within ninety minutes of cutting, crates are hydro-cooled and moved into our cold room.",
+                    "That simple timing difference means our cabbage, broccoli, and greens stay crisp in kitchen walk-ins without chemical washes."
+                  ],
+                  "takeaways": [
+                    "Harvested at dawn while hydrated",
+                    "Hydro-cooled within 90 minutes",
+                    "Zero chemical post-harvest washes"
+                  ],
+                  "image": "/agrarium/agr-blog-vegetables-v2.jpg",
+                  "alt": "Wooden crates of freshly picked farm vegetables"
+                },
+                {
+                  "id": "post-vineyard-notes",
+                  "category": "Vineyard",
+                  "date": "September 19, 2026",
+                  "readTime": "5 min read",
+                  "author": "Clara Bennett",
+                  "title": "Late-Summer Vineyard Pruning and Harvest Notes",
+                  "excerpt": "Balancing leaf canopy and sunlight exposure for sweet, even-ripening hillside grape clusters.",
+                  "paragraphs": [
+                    "In late summer we walk every trellised row to thin excess shade leaves around ripening grape clusters. Gentle morning sun dries dew quickly and deepens natural berry sweetness.",
+                    "Each cluster is clipped by hand into shallow crates so fruit arrives whole and unbruised."
+                  ],
+                  "takeaways": [
+                    "Canopy thinning boosts airflow",
+                    "Morning sun dries dew naturally",
+                    "Hand-clipped into shallow crates"
+                  ],
+                  "image": "/agrarium/agr-hero-vineyard-v2.jpg",
+                  "alt": "Vineyard rows at golden hour"
+                }
+              ]
+            }
+          }
+        },
+        "PrivacyPage": {
+          "variants": {
+            "AgriculturePrivacyPage2": {
+              "banner": {
+                "eyebrow": "Legal",
+                "title": "Privacy",
+                "titleAccent": "Policy",
+                "bgImage": "/agrarium/agr-hero-vineyard-v2.jpg",
+                "bgImageAlt": "Privacy Policy at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Privacy Policy"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "lastUpdated": "Last Updated: October 2026",
+              "sections": [
+                {
+                  "id": "pp-1",
+                  "heading": "Information We Collect",
+                  "body": "When you submit a contact inquiry, wholesale request, or newsletter signup on Agrarium, we collect only the name, email address, phone number, and message details you choose to share."
+                },
+                {
+                  "id": "pp-2",
+                  "heading": "How We Use Your Details",
+                  "body": "Your information is used solely to reply to your farm inquiries, share requested harvest availability sheets, or send seasonal updates you subscribed to."
+                },
+                {
+                  "id": "pp-3",
+                  "heading": "Data Protection & Contact",
+                  "body": "We never sell or rent your contact details to third parties. For privacy questions, email info@xyz.com or call +1 00000 00000."
+                }
+              ]
+            }
+          }
+        },
+        "TermsPage": {
+          "variants": {
+            "AgricultureTermsPage2": {
+              "banner": {
+                "eyebrow": "Legal",
+                "title": "Terms &",
+                "titleAccent": "Conditions",
+                "bgImage": "/agrarium/agr-hero-vegetables-v2.jpg",
+                "bgImageAlt": "Terms & Conditions at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Terms & Conditions"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "lastUpdated": "Last Updated: October 2026",
+              "sections": [
+                {
+                  "id": "tc-1",
+                  "heading": "Website Use",
+                  "body": "This website provides information about Agrarium farm harvests, seasonal produce, and wholesale inquiries. Content is provided for general informational purposes."
+                },
+                {
+                  "id": "tc-2",
+                  "heading": "Seasonal Availability",
+                  "body": "All crops, orchard fruits, and milled grains are subject to natural weather and seasonal harvest windows. Final quantities are confirmed upon order review."
+                },
+                {
+                  "id": "tc-3",
+                  "heading": "Contact & Inquiries",
+                  "body": "Questions regarding these terms can be directed to Agrarium at 123 Main St, New York, NY, USA or info@xyz.com."
+                }
+              ]
+            }
+          }
+        },
+        "SitemapPage": {
+          "variants": {
+            "AgricultureSitemapPage2": {
+              "banner": {
+                "eyebrow": "Directory",
+                "title": "Site",
+                "titleAccent": "Map",
+                "bgImage": "/agrarium/agr-cat-cereals-v2.jpg",
+                "bgImageAlt": "Sitemap at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Sitemap"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "groups": [
+                {
+                  "id": "sm-farm",
+                  "icon": "club",
+                  "title": "About Us",
+                  "description": "Learn about our estate, team, facilities, and soil care practices.",
+                  "links": [
+                    {
+                      "id": "sl-home",
+                      "label": "Home",
+                      "href": "/"
+                    },
+                    {
+                      "id": "sl-about",
+                      "label": "About Us",
+                      "href": "/about"
+                    },
+                    {
+                      "id": "sl-team",
+                      "label": "Our Team",
+                      "href": "/team"
+                    },
+                    {
+                      "id": "sl-cert",
+                      "label": "Certifications",
+                      "href": "/certifications"
+                    },
+                    {
+                      "id": "sl-fac",
+                      "label": "Facilities",
+                      "href": "/facilities"
+                    },
+                    {
+                      "id": "sl-soil",
+                      "label": "Soil Testing",
+                      "href": "/soil-testing"
+                    }
+                  ]
+                },
+                {
+                  "id": "sm-farming",
+                  "icon": "training",
+                  "title": "Farming",
+                  "description": "Explore our seasonal crops, harvest calendar, and wholesale supply.",
+                  "links": [
+                    {
+                      "id": "sl-crops",
+                      "label": "Crops",
+                      "href": "/crops"
+                    },
+                    {
+                      "id": "sl-wholesale",
+                      "label": "Wholesale",
+                      "href": "/wholesale"
+                    },
+                    {
+                      "id": "sl-cal",
+                      "label": "Harvest Calendar",
+                      "href": "/harvest-calendar"
+                    },
+                    {
+                      "id": "sl-ws",
+                      "label": "Workshops",
+                      "href": "/workshops"
+                    },
+                    {
+                      "id": "sl-gal",
+                      "label": "Gallery",
+                      "href": "/gallery"
+                    }
+                  ]
+                },
+                {
+                  "id": "sm-community",
+                  "icon": "community",
+                  "title": "Community & Blog",
+                  "description": "Farm stories, grower community, and open roles on our estate.",
+                  "links": [
+                    {
+                      "id": "sl-blog",
+                      "label": "Blog",
+                      "href": "/blog"
+                    },
+                    {
+                      "id": "sl-car",
+                      "label": "Careers",
+                      "href": "/careers"
+                    },
+                    {
+                      "id": "sl-apply",
+                      "label": "Apply Now",
+                      "href": "/apply-now"
+                    }
+                  ]
+                },
+                {
+                  "id": "sm-resources",
+                  "icon": "tools",
+                  "title": "Resources",
+                  "description": "Seasonal farming guides and frequently asked questions.",
+                  "links": [
+                    {
+                      "id": "sl-res",
+                      "label": "Farming Guides",
+                      "href": "/resources"
+                    },
+                    {
+                      "id": "sl-faq",
+                      "label": "FAQs",
+                      "href": "/faq"
+                    }
+                  ]
+                },
+                {
+                  "id": "sm-legal",
+                  "icon": "utility",
+                  "title": "Contact & Legal",
+                  "description": "Reach our farm gate or review site policies.",
+                  "links": [
+                    {
+                      "id": "sl-cont",
+                      "label": "Contact Us",
+                      "href": "/contact"
+                    },
+                    {
+                      "id": "sl-pp",
+                      "label": "Privacy Policy",
+                      "href": "/privacy-policy"
+                    },
+                    {
+                      "id": "sl-tc",
+                      "label": "Terms & Conditions",
+                      "href": "/terms"
+                    },
+                    {
+                      "id": "sl-dc",
+                      "label": "Disclaimer",
+                      "href": "/disclaimer"
+                    },
+                    {
+                      "id": "sl-ty",
+                      "label": "Thank You",
+                      "href": "/thank-you"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "NotFoundPage": {
+          "variants": {
+            "AgricultureNotFoundPage2": {
+              "codeLabel": "404",
+              "eyebrow": "Page Not Found",
+              "title": "Field Not Found",
+              "description": "The page you are looking for may have moved or been harvested for the season.",
+              "homeCtaLabel": "Back to Home",
+              "homeCtaHref": "/",
+              "secondaryCtaLabel": "Explore Crops",
+              "secondaryCtaHref": "/crops",
+              "quickLinksTitle": "Helpful Pages",
+              "quickLinks": [
+                {
+                  "id": "nf-about",
+                  "label": "About Us",
+                  "href": "/about"
+                },
+                {
+                  "id": "nf-crops",
+                  "label": "Crops",
+                  "href": "/crops"
+                },
+                {
+                  "id": "nf-gal",
+                  "label": "Gallery",
+                  "href": "/gallery"
+                },
+                {
+                  "id": "nf-contact",
+                  "label": "Contact Us",
+                  "href": "/contact"
+                }
+              ]
+            }
+          }
+        },
+        "ThankYouPage": {
+          "variants": {
+            "AgricultureThankYouPage2": {
+              "banner": {
+                "eyebrow": "Confirmation",
+                "title": "Thank",
+                "titleAccent": "You",
+                "subtitle": "We received your message and our farm team will reply shortly.",
+                "bgImage": "/agrarium/agr-hero-vineyard-v2.jpg",
+                "bgImageAlt": "Thank you from Agrarium",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Thank You"
+                  }
+                ]
+              },
+              "badge": "Submission Received",
+              "title": "Thank You for Reaching Out",
+              "description": "We received your message and our Agrarium farm team will get back to you shortly.",
+              "nextStepsTitle": "What Happens Next",
+              "nextSteps": [
+                "Our farm coordinator reviews your inquiry within one business day",
+                "For wholesale requests, we share current harvest availability and crate counts",
+                "You can also call +1 00000 00000 during farm gate hours"
+              ],
+              "homeCtaLabel": "Return Home",
+              "homeCtaHref": "/",
+              "programsCtaLabel": "Explore Crops",
+              "programsCtaHref": "/crops"
+            }
+          }
+        },
+        "CareersPage": {
+          "variants": {
+            "AgricultureCareersPage2": {
+              "banner": {
+                "eyebrow": "Join Our Team",
+                "title": "Farm",
+                "titleAccent": "Careers",
+                "subtitle": "We hire seasonal harvesters, tractor operators, and greenhouse leads.",
+                "bgImage": "/agrarium/agr-blog-farming-v2.jpg",
+                "bgImageAlt": "Agrarium Farm Careers",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Careers"
+                  }
+                ]
+              },
+              "introTitle": "Work Outdoors With Purpose",
+              "introSubtitle": "We hire seasonal harvesters, tractor operators, and greenhouse leads who care about honest food.",
+              "ctaLabel": "Apply Now",
+              "ctaHref": "/apply-now",
+              "items": [
+                {
+                  "id": "job-1",
+                  "badge": "Full-Time Seasonal",
+                  "meta": "Valley Estate",
+                  "title": "Field & Harvest Crew",
+                  "description": "Morning vegetable harvesting, crate sorting, and bed weeding alongside our field leads.",
+                  "image": "/agrarium/agr-blog-vegetables-v2.jpg",
+                  "imageAlt": "Field and harvest crew",
+                  "points": [
+                    "Comfortable working outdoors",
+                    "Attention to produce quality",
+                    "Team-oriented mindset"
+                  ]
+                },
+                {
+                  "id": "job-2",
+                  "badge": "Full-Time",
+                  "meta": "South Orchard",
+                  "title": "Orchard & Irrigation Technician",
+                  "description": "Maintain drip lines, monitor soil moisture, and assist with seasonal pruning.",
+                  "image": "/agrarium/agr-cat-gardening-v2.jpg",
+                  "imageAlt": "Orchard and irrigation technician",
+                  "points": [
+                    "Basic irrigation experience",
+                    "Valid driver license",
+                    "Steady work ethic"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "FacilitiesPage": {
+          "variants": {
+            "AgricultureFacilitiesPage2": {
+              "banner": {
+                "eyebrow": "Farm Technology",
+                "title": "Facilities &",
+                "titleAccent": "Technology",
+                "subtitle": "Practical modern farming equipment, automated irrigation, and post-harvest cooling on our estate.",
+                "bgImage": "/agrarium/agr-blog-farming-v2.jpg",
+                "bgImageAlt": "Modern farming equipment in the field",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Facilities & Tech"
+                  }
+                ]
+              },
+              "introTitle": "Modern Farming Technology & Estate Facilities",
+              "introSubtitle": "Tools and systems we use every day to save water, protect topsoil, and keep harvests fresh without chemicals.",
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/contact",
+              "items": [
+                {
+                  "id": "fac-irrigation",
+                  "badge": "Smart Irrigation",
+                  "meta": "Solar & Sensor Driven",
+                  "title": "Drip Lines & Soil Moisture Sensors",
+                  "description": "Subsurface drip lines paired with field moisture probes deliver exact water to root zones and cut summer water draw.",
+                  "image": "/agrarium/agr-fac-irrigation-v2.jpg",
+                  "imageAlt": "Solar-powered drip irrigation lines in green crop rows",
+                  "points": [
+                    "Root-zone moisture telemetry across orchard blocks",
+                    "Solar-powered pumps drawing from rainwater ponds",
+                    "Up to 40% lower water usage versus overhead sprinklers"
+                  ]
+                },
+                {
+                  "id": "fac-greenhouse",
+                  "badge": "Climate Control",
+                  "meta": "4 Acres Covered",
+                  "title": "Automated Seedling Glasshouses",
+                  "description": "Temperature-regulated propagation houses with automated roof vents and fine misting start healthy transplants early.",
+                  "image": "/agrarium/agr-fac-greenhouse-v2.jpg",
+                  "imageAlt": "Automated glasshouse with overhead misting and vegetable seedlings",
+                  "points": [
+                    "Automated shade screens and roof vent cooling",
+                    "Filtered rainwater misting benches",
+                    "Stronger early-spring vegetable seedlings"
+                  ]
+                },
+                {
+                  "id": "fac-cooling",
+                  "badge": "Cold Chain",
+                  "meta": "Post-Harvest Care",
+                  "title": "Hydro-Cooling & Cold-Room Storage",
+                  "description": "Field heat is removed within 90 minutes of dawn harvest using chilled water baths and humidity-controlled rooms.",
+                  "image": "/agrarium/agr-fac-cooling-v2.jpg",
+                  "imageAlt": "Modern farm cold-storage room with wooden harvest crates",
+                  "points": [
+                    "Rapid cooling right after morning picking",
+                    "Ethylene-separated fruit and leafy green rooms",
+                    "Longer natural crispness without chemical preservatives"
+                  ]
+                },
+                {
+                  "id": "fac-precision",
+                  "badge": "Field Equipment",
+                  "meta": "Low-Till GPS",
+                  "title": "Precision Tractors & Stone Grain Mill",
+                  "description": "GPS-guided low-till implements protect soil structure while our on-site stone mill cleans and grinds heritage wheat to order.",
+                  "image": "/agrarium/agr-blog-farming-v2.jpg",
+                  "imageAlt": "Tractor working in sunlit farm field",
+                  "points": [
+                    "Controlled-traffic wheel tracks prevent soil compaction",
+                    "Precision cover-crop seeders for autumn soil cover",
+                    "Cool stone-milling preserving natural grain nutrition"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "ApplyNowPage": {
+          "variants": {
+            "AgricultureApplyNowPage2": {
+              "banner": {
+                "eyebrow": "Applications",
+                "title": "Apply to",
+                "titleAccent": "Agrarium",
+                "subtitle": "Apply for a farm role, seasonal apprenticeship, or wholesale partnership.",
+                "bgImage": "/agrarium/agr-blog-farming-v2.jpg",
+                "bgImageAlt": "Apply to Agrarium",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Apply Now"
+                  }
+                ]
+              },
+              "eyebrow": "Get Started",
+              "titleWhite": "Send Your",
+              "titleAccent": "Application",
+              "subtitle": "Apply for a farm role, seasonal apprenticeship, or wholesale partnership.",
+              "nameLabel": "Full Name",
+              "namePlaceholder": "Your full name",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "you@example.com",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "+1 00000 00000",
+              "roleLabel": "Area of Interest",
+              "roles": [
+                "Field & Harvest Crew",
+                "Orchard & Irrigation Technician",
+                "Wholesale / CSA Partnership",
+                "Seasonal Apprenticeship"
+              ],
+              "experienceLabel": "Relevant Experience",
+              "experiencePlaceholder": "e.g. 2 seasons market gardening or kitchen sourcing",
+              "resumeLabel": "Portfolio or Note Link (Optional)",
+              "resumePlaceholder": "https://...",
+              "messageLabel": "Tell Us About Yourself",
+              "messagePlaceholder": "Share your availability and interest...",
+              "submitLabel": "Submit Application",
+              "errorMessage": "Please fill in your name, email, and message before submitting."
+            }
+          }
+        },
+        "DisclaimerPage": {
+          "variants": {
+            "AgricultureDisclaimerPage2": {
+              "banner": {
+                "eyebrow": "Legal",
+                "title": "Farm",
+                "titleAccent": "Disclaimer",
+                "bgImage": "/agrarium/agr-hero-wheat-v2.jpg",
+                "bgImageAlt": "Disclaimer at Agrarium Farms",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Disclaimer"
+                  }
+                ],
+                "subtitle": "Seasonal harvests, sustainable farming practices, and fresh produce from Agrarium."
+              },
+              "lastUpdated": "Last Updated: October 2026",
+              "sections": [
+                {
+                  "id": "dc-1",
+                  "heading": "General Information",
+                  "body": "All farming guides, harvest calendars, and yield estimators on Agrarium are shared for general reference and educational use."
+                },
+                {
+                  "id": "dc-2",
+                  "heading": "Field & Weather Variability",
+                  "body": "Actual crop yields, seeding rates, and harvest dates vary depending on local soil composition, rainfall, and climate conditions."
+                },
+                {
+                  "id": "dc-3",
+                  "heading": "External Links",
+                  "body": "Any external links included for convenience do not imply endorsement, and Agrarium is not responsible for third-party site content."
+                }
+              ]
+            }
+          }
+        },
+        "Classes": {
+          "variants": {
+            "AgricultureClasses2": {
+              "eyebrow": "What We Grow",
+              "titleWhite": "Crops &",
+              "titleAccent": "Orchards",
+              "subtitle": "Seasonal harvests cultivated across our valley fields and sunlit orchards.",
+              "viewAllLabel": "View All Crops",
+              "viewAllHref": "/crops",
+              "detailCtaLabel": "Explore Crop",
+              "items": [
+                {
+                  "id": "crop-wheat",
+                  "title": "Heritage Wheat & Oats",
+                  "level": "Cereals",
+                  "duration": "Summer Harvest",
+                  "affiliation": "Field Block A",
+                  "eligibility": "Wholesale & Mill",
+                  "description": "Dryland heritage wheat and oats stone-milled for bakeries and local grocers.",
+                  "overview": "Grown in compost-enriched valley loam without synthetic sprays, our heritage grains are cleaned and milled fresh to order.",
+                  "highlights": [
+                    "Non-GMO heritage seed",
+                    "Natural dryland ripening",
+                    "Cleaned and bagged on site"
+                  ],
+                  "careers": [
+                    "Artisan Bakeries",
+                    "Local Grocers",
+                    "Stone Flour Mills"
+                  ],
+                  "image": "/agrarium/agr-cat-cereals-v2.jpg",
+                  "alt": "Golden wheat ears"
+                },
+                {
+                  "id": "crop-peach",
+                  "title": "Orchard Peaches & Pears",
+                  "level": "Fruits",
+                  "duration": "Mid-Summer",
+                  "affiliation": "South Orchard",
+                  "eligibility": "Fresh Market & CSA",
+                  "description": "Tree-ripened freestone peaches and sweet pears picked by hand.",
+                  "overview": "Drip-irrigated orchard rows produce fragrant, juicy stone fruit picked at dawn and packed in ventilated wooden crates.",
+                  "highlights": [
+                    "Hand-picked at peak ripeness",
+                    "Zero wax coatings",
+                    "Packed in ventilated crates"
+                  ],
+                  "careers": [
+                    "Farm-Gate Markets",
+                    "Pastry Kitchens",
+                    "Seasonal CSA Boxes"
+                  ],
+                  "image": "/agrarium/agr-prod-peach-v2.jpg",
+                  "alt": "Fresh ripe peaches"
+                },
+                {
+                  "id": "crop-greens",
+                  "title": "Seasonal Vegetables",
+                  "level": "Vegetables",
+                  "duration": "Spring – Autumn",
+                  "affiliation": "Valley Beds",
+                  "eligibility": "Daily Dispatch",
+                  "description": "Crisp cabbage, broccoli, vine tomatoes, and sweet carrots harvested daily.",
+                  "overview": "Cut early in the morning and hydro-cooled within two hours so leafy greens and root crops stay crisp for local kitchens.",
+                  "highlights": [
+                    "Picked at dawn",
+                    "Hydro-cooled for crispness",
+                    "Compost-enriched beds"
+                  ],
+                  "careers": [
+                    "Neighborhood Grocers",
+                    "Farm-to-Table Kitchens",
+                    "Family CSA"
+                  ],
+                  "image": "/agrarium/agr-blog-vegetables-v2.jpg",
+                  "alt": "Fresh harvested vegetables"
+                },
+                {
+                  "id": "crop-grapes",
+                  "title": "Vineyard Table Grapes",
+                  "level": "Vineyard",
+                  "duration": "Late Summer",
+                  "affiliation": "Hillside Rows",
+                  "eligibility": "Seasonal Harvest",
+                  "description": "Sun-warmed purple and amber grapes grown on trellised hillside rows.",
+                  "overview": "Balanced canopy pruning lets morning sunlight sweeten each cluster naturally before hand-clipping into shallow crates.",
+                  "highlights": [
+                    "Drip-irrigated vines",
+                    "High natural sugar balance",
+                    "Hand-trimmed clusters"
+                  ],
+                  "careers": [
+                    "Specialty Fruit Shops",
+                    "Tasting Tables",
+                    "Local Markets"
+                  ],
+                  "image": "/agrarium/agr-gal-grapes-v2.jpg",
+                  "alt": "Purple vineyard grapes"
+                },
+                {
+                  "id": "crop-mandarins",
+                  "title": "Sweet Orchard Mandarins",
+                  "level": "Citrus",
+                  "duration": "Autumn Harvest",
+                  "affiliation": "Sunny Slope",
+                  "eligibility": "Fresh Market",
+                  "description": "Easy-peel orchard mandarins ripened on warm south-facing hillside rows.",
+                  "overview": "Grown on sheltered hillside terraces that soak up autumn sun, our mandarins develop bright citrus aroma and natural sweetness without artificial ripening.",
+                  "highlights": [
+                    "Picked with stems and leaves intact",
+                    "Zero wax or dye treatments",
+                    "Sorted by hand at our packing shed"
+                  ],
+                  "careers": [
+                    "Fruit Markets",
+                    "Family CSA Boxes"
+                  ],
+                  "image": "/agrarium/agr-gal-mandarins-v2.jpg",
+                  "alt": "Ripe mandarins on sunlit orchard branch"
+                },
+                {
+                  "id": "crop-broccoli",
+                  "title": "Garden Broccoli & Cabbage",
+                  "level": "Brassicas",
+                  "duration": "Spring & Autumn",
+                  "affiliation": "North Loam Beds",
+                  "eligibility": "Daily Harvest",
+                  "description": "Tight-headed green broccoli and crisp layered cabbage grown in cool valley loam.",
+                  "overview": "Cool valley nights and compost-rich loam give our broccoli florets and green cabbages a tender crunch and mild sweetness prized by neighborhood kitchens.",
+                  "highlights": [
+                    "Compost-fed raised beds",
+                    "Cut early at dawn for crispness",
+                    "Chilled promptly in farm cold rooms"
+                  ],
+                  "careers": [
+                    "Local Grocers",
+                    "Farm-to-Table Kitchens"
+                  ],
+                  "image": "/agrarium/agr-hero-vegetables-v2.jpg",
+                  "alt": "Freshly harvested broccoli, cabbage, and seasonal vegetables"
+                }
+              ]
+            }
+          }
+        },
+        "Trainers": {
+          "variants": {
+            "AgricultureTrainers2": {
+              "eyebrow": "Our People",
+              "titleWhite": "Farm",
+              "titleAccent": "Specialists",
+              "subtitle": "Experienced growers, orchardists, and agronomists guiding every harvest.",
+              "ctaLabel": "Meet Full Team",
+              "ctaHref": "/team",
+              "profileCtaLabel": "View Profile",
+              "members": [
+                {
+                  "id": "team-andy",
+                  "name": "Andy Collins",
+                  "role": "Estate Director & Head Grower",
+                  "qualification": "Master Agronomist",
+                  "department": "Field & Cereal Crops",
+                  "experience": "28 Years",
+                  "bio": "Leads field planning, cover cropping, and grain milling across Agrarium estate.",
+                  "officeHours": "Mon – Fri: 7:30 AM – 4:00 PM",
+                  "subjects": [
+                    "Cereal Rotation",
+                    "Soil Health",
+                    "Stone Milling"
+                  ],
+                  "image": "/agrarium/agr-team-andy-v2.jpg",
+                  "alt": "Andy Collins, Estate Director and Head Grower"
+                },
+                {
+                  "id": "team-clara",
+                  "name": "Clara Bennett",
+                  "role": "Orchard & Vineyard Lead",
+                  "qualification": "Horticulture Specialist",
+                  "department": "Orchards & Vineyard",
+                  "experience": "16 Years",
+                  "bio": "Oversees winter pruning, blossom care, and hand-harvested summer orchard fruit.",
+                  "officeHours": "Tue – Sat: 8:00 AM – 4:30 PM",
+                  "subjects": [
+                    "Stone Fruit Care",
+                    "Canopy Pruning",
+                    "Pollinator Habitats"
+                  ],
+                  "image": "/agrarium/agr-team-clara-v2.jpg",
+                  "alt": "Clara Bennett, Orchard and Vineyard Lead"
+                },
+                {
+                  "id": "team-marcus",
+                  "name": "Marcus Reid",
+                  "role": "Greenhouse & Vegetable Lead",
+                  "qualification": "Protected Cropping Lead",
+                  "department": "Market Gardens",
+                  "experience": "14 Years",
+                  "bio": "Manages early-spring seed trays, drip irrigation, and daily vegetable harvests.",
+                  "officeHours": "Mon – Sat: 7:00 AM – 3:30 PM",
+                  "subjects": [
+                    "Seed Propagation",
+                    "Drip Irrigation",
+                    "Morning Harvests"
+                  ],
+                  "image": "/agrarium/agr-team-marcus-v2.jpg",
+                  "alt": "Marcus Reid, Greenhouse and Vegetable Lead"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureSoilTesting": {
+          "variants": {
+            "AgricultureSoilTesting2": {
+              "banner": {
+                "eyebrow": "Soil Care",
+                "title": "Soil",
+                "titleAccent": "Testing",
+                "subtitle": "Seasonal core sampling, pH checks, and organic matter audits across our fields.",
+                "bgImage": "/agrarium/agr-soil-sampling-v2.jpg",
+                "bgImageAlt": "Collecting topsoil samples in the field",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Soil Testing"
+                  }
+                ]
+              },
+              "eyebrow": "Field Diagnostics",
+              "heading": "Core Sampling & Soil Checks Before Every Planting",
+              "leadParagraph": "Healthy harvests start with knowing what the soil already holds before spreading a single load of compost.",
+              "bodyParagraph": "Each spring and autumn, our team pulls 6-inch soil cores across every cereal, vegetable, and orchard block. Testing pH, organic matter, and moisture lets us feed each bed accurately without over-applying.",
+              "primaryImage": "/agrarium/agr-soil-sampling-v2.jpg",
+              "primaryImageAlt": "Hands collecting dark topsoil sample in the field",
+              "secondaryImage": "/agrarium/agr-soil-lab-v2.jpg",
+              "secondaryImageAlt": "Soil sample jars and pH probe on farm workbench",
+              "tableTitle": "What We Measure Per Field Block",
+              "colParameter": "Parameter",
+              "colRange": "Target Range",
+              "colPurpose": "Why It Matters",
+              "parameters": [
+                {
+                  "id": "sp-ph",
+                  "parameter": "Soil pH",
+                  "idealRange": "6.2 – 6.8",
+                  "purpose": "Keeps phosphorus, calcium, and trace minerals naturally available to crop roots."
+                },
+                {
+                  "id": "sp-om",
+                  "parameter": "Organic Matter",
+                  "idealRange": "4.0% – 6.5%",
+                  "purpose": "Holds summer rainwater in the root zone and supports active earthworm populations."
+                },
+                {
+                  "id": "sp-npk",
+                  "parameter": "N-P-K Balance",
+                  "idealRange": "Crop-Matched",
+                  "purpose": "Sets exact aged-compost and clover cover-crop rates without nutrient runoff."
+                },
+                {
+                  "id": "sp-moist",
+                  "parameter": "Root Moisture",
+                  "idealRange": "18% – 28% VWC",
+                  "purpose": "Guides drip irrigation intervals so orchard trees and greens never stress."
+                }
+              ],
+              "stepsTitle": "How Our Seasonal Soil Audit Works",
+              "steps": [
+                {
+                  "id": "ss-1",
+                  "stepNumber": "01",
+                  "title": "Pull Field Cores",
+                  "description": "We take 10–12 uniform 6-inch cores in a zig-zag pattern across each parcel and mix them into one clean sample."
+                },
+                {
+                  "id": "ss-2",
+                  "stepNumber": "02",
+                  "title": "Bench & Lab Analysis",
+                  "description": "Samples are checked for pH, electrical conductivity, organic matter, and key mineral levels."
+                },
+                {
+                  "id": "ss-3",
+                  "stepNumber": "03",
+                  "title": "Compost & Crop Plan",
+                  "description": "Results guide our spring compost tonnage and autumn cover-crop seed mix for that exact block."
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureWholesale": {
+          "variants": {
+            "AgricultureWholesale2": {
+              "banner": {
+                "eyebrow": "Direct Supply",
+                "title": "Wholesale",
+                "titleAccent": "Supply",
+                "subtitle": "Fresh farm crates and stone-milled grains delivered directly from our fields.",
+                "bgImage": "/agrarium/agr-blog-vegetables-v2.jpg",
+                "bgImageAlt": "Freshly packed farm produce crates for wholesale",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Wholesale"
+                  }
+                ]
+              },
+              "eyebrow": "Direct From Our Fields",
+              "heading": "Simple Wholesale Supply for Grocers & Kitchens",
+              "subtitle": "No middleman cold storage. Order seasonal crates, orchard fruit, and stone-milled flour harvested the same morning.",
+              "tiers": [
+                {
+                  "id": "ws-grocer",
+                  "badge": "Weekly Crates",
+                  "title": "Neighborhood Grocers",
+                  "description": "Steady weekly deliveries of crisp leafy greens, root crops, and tree-ripened orchard fruit.",
+                  "points": [
+                    "10kg and 15kg ventilated wooden crates",
+                    "Picked at dawn and hydro-cooled within 90 minutes",
+                    "Weekly harvest sheet sent every Monday morning"
+                  ],
+                  "ctaLabel": "Request Produce Sheet",
+                  "ctaHref": "/contact"
+                },
+                {
+                  "id": "ws-kitchen",
+                  "badge": "Custom Orders",
+                  "title": "Restaurants & Bakeries",
+                  "description": "Tailored crate mixes and freshly ground heritage wheat flour matched to your weekly menu.",
+                  "points": [
+                    "Flexible mid-week and weekend drop-offs",
+                    "Same-day orchard peaches, grapes, and herbs",
+                    "Unbleached stone-milled whole wheat & oat sacks"
+                  ],
+                  "ctaLabel": "Inquire for Kitchen",
+                  "ctaHref": "/contact"
+                },
+                {
+                  "id": "ws-mill",
+                  "badge": "Pallet & Sack",
+                  "title": "Bulk Grain & Mill",
+                  "description": "Cleaned, moisture-tested heritage wheat, barley, and rolled oats bagged fresh at our mill.",
+                  "points": [
+                    "25kg and 50kg kraft paper grain sacks",
+                    "Full field-lot traceability and protein testing",
+                    "Seasonal contract pricing for regular buyers"
+                  ],
+                  "ctaLabel": "Book Mill Supply",
+                  "ctaHref": "/contact"
+                }
+              ],
+              "stepsTitle": "How Wholesale Ordering Works",
+              "steps": [
+                {
+                  "id": "ws-s1",
+                  "stepNumber": "01",
+                  "title": "Get Weekly Availability",
+                  "description": "Reach out via our contact form or call +1 00000 00000 to receive this week’s fresh crop list."
+                },
+                {
+                  "id": "ws-s2",
+                  "stepNumber": "02",
+                  "title": "Confirm Crate Quantities",
+                  "description": "Choose your crate counts or grain sack weights before our Tuesday and Friday harvest cutoffs."
+                },
+                {
+                  "id": "ws-s3",
+                  "stepNumber": "03",
+                  "title": "Dawn Harvest & Dispatch",
+                  "description": "We pick, hydro-cool, and load your order straight from our packing shed for fresh arrival."
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureWorkshops": {
+          "variants": {
+            "AgricultureWorkshops2": {
+              "banner": {
+                "eyebrow": "Field Learning",
+                "title": "Farm",
+                "titleAccent": "Workshops",
+                "subtitle": "Practical, hands-on sessions in our orchards, glasshouses, and compost yard.",
+                "bgImage": "/agrarium/agr-cat-gardening-v2.jpg",
+                "bgImageAlt": "Agrarium orchard and field workshops",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Workshops"
+                  }
+                ]
+              },
+              "eyebrow": "Hands-On Sessions",
+              "heading": "Practical Workshops in the Field & Orchard",
+              "subtitle": "Small-group sessions led by our own growers. Bring sturdy boots and learn directly where the crops grow.",
+              "topicsLabel": "What You Will Practice",
+              "items": [
+                {
+                  "id": "ws-pruning",
+                  "season": "Winter Session",
+                  "schedule": "Saturdays, 9:00 AM – 12:30 PM",
+                  "location": "South Orchard",
+                  "instructor": "Clara Bennett",
+                  "title": "Orchard Fruit Tree Pruning & Canopy Care",
+                  "description": "Learn clean dormant pruning cuts that open fruit canopies to morning sunlight and keep peach and pear trees productive for decades.",
+                  "topics": [
+                    "Blade sharpening & sanitation",
+                    "Vase-shape scaffold pruning",
+                    "Thinning fruiting spurs"
+                  ],
+                  "image": "/agrarium/agr-gal-mandarins-v2.jpg",
+                  "imageAlt": "Sunlit orchard fruit tree branches",
+                  "ctaLabel": "Reserve Spot",
+                  "ctaHref": "/apply-now"
+                },
+                {
+                  "id": "ws-compost",
+                  "season": "Monthly Session",
+                  "schedule": "First Saturday, 10:00 AM – 1:00 PM",
+                  "location": "Estate Compost Yard",
+                  "instructor": "Andy Collins",
+                  "title": "Farm-Scale Composting & Living Soil Care",
+                  "description": "Build rich, odor-free compost piles using farm straw, orchard prunings, and cover-crop greens to feed vegetable beds naturally.",
+                  "topics": [
+                    "Carbon-to-nitrogen pile layering",
+                    "Core temperature & moisture checks",
+                    "Screening finished humus"
+                  ],
+                  "image": "/agrarium/agr-soil-sampling-v2.jpg",
+                  "imageAlt": "Hands inspecting dark compost-rich topsoil",
+                  "ctaLabel": "Reserve Spot",
+                  "ctaHref": "/apply-now"
+                },
+                {
+                  "id": "ws-irrigation",
+                  "season": "Spring Session",
+                  "schedule": "Bi-Weekly, 8:30 AM – 11:30 AM",
+                  "location": "North Loam Beds",
+                  "instructor": "Marcus Reid",
+                  "title": "Drip Irrigation Lines & Rainwater Setup",
+                  "description": "Step-by-step installation of low-pressure drip tape, inline filters, and soil moisture probes that cut summer water waste.",
+                  "topics": [
+                    "Mainline & header layout",
+                    "Pressure regulators & flush valves",
+                    "Moisture-probe scheduling"
+                  ],
+                  "image": "/agrarium/agr-fac-irrigation-v2.jpg",
+                  "imageAlt": "Drip irrigation lines in green crop rows",
+                  "ctaLabel": "Reserve Spot",
+                  "ctaHref": "/apply-now"
+                },
+                {
+                  "id": "ws-seedling",
+                  "season": "Early Spring",
+                  "schedule": "Sundays, 9:30 AM – 12:00 PM",
+                  "location": "Seedling Glasshouse",
+                  "instructor": "Marcus Reid",
+                  "title": "Seed Saving & Glasshouse Tray Propagation",
+                  "description": "Select open-pollinated heritage seeds, mix organic potting media, and raise sturdy vegetable transplants ready for field beds.",
+                  "topics": [
+                    "Heritage seed cleaning & storage",
+                    "Propagation tray seeding depth",
+                    "Hardening off young greens"
+                  ],
+                  "image": "/agrarium/agr-fac-greenhouse-v2.jpg",
+                  "imageAlt": "Glasshouse benches with young green seedlings",
+                  "ctaLabel": "Reserve Spot",
+                  "ctaHref": "/apply-now"
+                }
+              ]
+            }
+          }
+        },
+        "AgricultureGuides": {
+          "variants": {
+            "AgricultureGuides2": {
+              "banner": {
+                "eyebrow": "Field Notes",
+                "title": "Farming",
+                "titleAccent": "Guides",
+                "subtitle": "Practical growing notes written from our day-to-day field and orchard records.",
+                "bgImage": "/agrarium/agr-hero-wheat-v2.jpg",
+                "bgImageAlt": "Agrarium wheat fields and farming guides",
+                "paths": [
+                  {
+                    "id": "p-home",
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "id": "p-curr",
+                    "label": "Farming Guides"
+                  }
+                ]
+              },
+              "eyebrow": "Practical Knowledge",
+              "heading": "Seasonal Growing & Soil Care Guides",
+              "subtitle": "Step-by-step field notes covering soil prep, irrigation timing, glasshouse seedlings, and harvest storage.",
+              "featuredLabel": "Field Handbook",
+              "featuredTitle": "Spring-to-Autumn Crop & Soil Checklist",
+              "featuredDescription": "A quick pre-season checklist our growers follow before shaping beds, setting drip lines, and seeding cover crops.",
+              "featuredImage": "/agrarium/agr-soil-lab-v2.jpg",
+              "featuredImageAlt": "Agronomy workbench with soil jars and pH meter",
+              "featuredPoints": [
+                "Check 6-inch soil temperature before early seeding",
+                "Pull core samples before setting spring compost rates",
+                "Flush drip headers and inspect filters before summer",
+                "Seed autumn clover & rye immediately after grain harvest"
+              ],
+              "items": [
+                {
+                  "id": "fg-spring-beds",
+                  "topic": "Soil Prep",
+                  "season": "Early Spring",
+                  "title": "Preparing Raised Beds for Spring Planting",
+                  "summary": "Wait until topsoil crumbles cleanly in your hand before shaping beds and incorporating aged compost.",
+                  "tips": [
+                    "Avoid working wet clay soil to prevent compaction",
+                    "Spread 1–2 inches of screened compost on bed tops",
+                    "Warm early beds with breathable row cover"
+                  ],
+                  "image": "/agrarium/agr-soil-sampling-v2.jpg",
+                  "imageAlt": "Collecting rich dark topsoil sample"
+                },
+                {
+                  "id": "fg-cover-crops",
+                  "topic": "Cover Crops",
+                  "season": "Autumn",
+                  "title": "Cover Cropping for Winter Soil Protection",
+                  "summary": "Crimson clover and winter rye shield bare earth from heavy rain and feed spring microbes naturally.",
+                  "tips": [
+                    "Seed within two weeks of summer grain harvest",
+                    "Pair legumes with cereal rye for root diversity",
+                    "Turn under 3 weeks before spring transplanting"
+                  ],
+                  "image": "/agrarium/agr-blog-farming-v2.jpg",
+                  "imageAlt": "Tractor cultivating sunlit crop rows"
+                },
+                {
+                  "id": "fg-drip",
+                  "topic": "Irrigation",
+                  "season": "Summer",
+                  "title": "Drip Irrigation Timing & Moisture Checks",
+                  "summary": "Water deeply at dawn so moisture reaches root zones with minimal midday evaporation.",
+                  "tips": [
+                    "Check 4-inch soil moisture before starting pumps",
+                    "Keep orchard drip pressure steady at 10–15 PSI",
+                    "Mulch bare rows with clean straw to hold moisture"
+                  ],
+                  "image": "/agrarium/agr-fac-irrigation-v2.jpg",
+                  "imageAlt": "Drip irrigation lines in green crop rows"
+                },
+                {
+                  "id": "fg-seedlings",
+                  "topic": "Glasshouse",
+                  "season": "Spring",
+                  "title": "Seedling Hardening & Tray Spacing",
+                  "summary": "Gradually introduce greenhouse transplants to outdoor breeze and sunlight before field planting.",
+                  "tips": [
+                    "Begin hardening off 7–10 days before transplant",
+                    "Water trays in the morning so foliage dries fast",
+                    "Discard weak or leggy starts at grading"
+                  ],
+                  "image": "/agrarium/agr-fac-greenhouse-v2.jpg",
+                  "imageAlt": "Glasshouse benches with healthy vegetable seedlings"
+                },
+                {
+                  "id": "fg-orchard",
+                  "topic": "Orchards",
+                  "season": "Winter & Spring",
+                  "title": "Orchard Pruning & Pollinator Borders",
+                  "summary": "Open fruit canopies to airflow and plant flowering borders along tree rows for native bees.",
+                  "tips": [
+                    "Prune stone fruit on dry, frost-free mornings",
+                    "Leave 15-foot wildflower strips along row ends",
+                    "Never spray blossoms during active bee flight"
+                  ],
+                  "image": "/agrarium/agr-cat-gardening-v2.jpg",
+                  "imageAlt": "Manicured orchard and garden rows"
+                },
+                {
+                  "id": "fg-storage",
+                  "topic": "Post-Harvest",
+                  "season": "Year-Round",
+                  "title": "Dawn Picking & Cold-Room Storage",
+                  "summary": "Harvesting before field heat builds preserves natural sugars and keeps greens crisp longer.",
+                  "tips": [
+                    "Cut leafy greens within two hours of sunrise",
+                    "Hydro-cool crates before stacking in cold rooms",
+                    "Store apples and pears away from leafy greens"
+                  ],
+                  "image": "/agrarium/agr-fac-cooling-v2.jpg",
+                  "imageAlt": "Farm cold-storage room with wooden harvest crates"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "404": {
+      "components": [
+        {
+          "key": "NotFoundPage",
+          "component": "NotFoundSection"
+        }
+      ]
+    },
+    "home": {
+      "components": [
+        {
+          "key": "AgricultureHero",
+          "component": "Hero"
+        },
+        {
+          "key": "AgricultureAboutUs",
+          "component": "AboutUs"
+        },
+        {
+          "key": "AgricultureCategories",
+          "component": "CategoryCards"
+        },
+        {
+          "key": "AgricultureBenefitsDark",
+          "component": "BenefitsDark"
+        },
+        {
+          "key": "AgricultureExperience",
+          "component": "ExperienceSection"
+        },
+        {
+          "key": "AgricultureProducts",
+          "component": "ProductsSection"
+        },
+        {
+          "key": "AgricultureCropHighlights",
+          "component": "CropHighlights"
+        },
+        {
+          "key": "AgricultureGallery",
+          "component": "Gallery"
+        },
+        {
+          "key": "AgricultureTestimonials",
+          "component": "Testimonials"
+        },
+        {
+          "key": "AgricultureBlog",
+          "component": "BlogSection"
+        },
+        {
+          "key": "AgriculturePartnersBottom",
+          "component": "PartnersStrip"
+        },
+        {
+          "key": "AgricultureContact",
+          "component": "Contact"
+        }
+      ]
+    },
+    "about": {
+      "components": [
+        {
+          "key": "AboutPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "AgricultureAboutPageIntro",
+          "component": "AboutPageIntro"
+        },
+        {
+          "key": "AgricultureHarvestStatement",
+          "component": "HarvestStatement"
+        },
+        {
+          "key": "MissionVision",
+          "component": "MissionVision"
+        },
+        {
+          "key": "CoreValues",
+          "component": "CoreValues"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "WhyChooseUs"
+        }
+      ]
+    },
+    "apply-now": {
+      "components": [
+        {
+          "key": "ApplyNowPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "ApplyNowPage",
+          "component": "ApplyNowForm"
+        }
+      ]
+    },
+    "blog": {
+      "components": [
+        {
+          "key": "BlogPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "BlogPage",
+          "component": "BlogList"
+        }
+      ]
+    },
+    "blog/[id]": {
+      "components": [
+        {
+          "key": "BlogPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "BlogPage",
+          "component": "BlogDetail"
+        }
+      ]
+    },
+    "careers": {
+      "components": [
+        {
+          "key": "CareersPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "CareersPage",
+          "component": "CareersList"
+        }
+      ]
+    },
+    "certifications": {
+      "components": [
+        {
+          "key": "CertificationsPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "Certifications",
+          "component": "Certifications"
+        }
+      ]
+    },
+    "certifications/[id]": {
+      "components": [
+        {
+          "key": "CertificationsPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "Certifications",
+          "component": "Certifications"
+        }
+      ]
+    },
+    "contact": {
+      "components": [
+        {
+          "key": "ContactPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "ContactPage",
+          "component": "ContactInfo"
+        },
+        {
+          "key": "Contact",
+          "component": "Contact"
+        }
+      ]
+    },
+    "crops": {
+      "components": [
+        {
+          "key": "ClassesPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "CropsList",
+          "component": "CropsGrid"
+        }
+      ]
+    },
+    "crops/[id]": {
+      "components": [
+        {
+          "key": "ClassesPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "ClassesPage",
+          "component": "CropsGrid"
+        }
+      ]
+    },
+    "disclaimer": {
+      "components": [
+        {
+          "key": "DisclaimerPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "DisclaimerPage",
+          "component": "LegalSection"
+        }
+      ]
+    },
+    "facilities": {
+      "components": [
+        {
+          "key": "FacilitiesPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "FacilitiesPage",
+          "component": "FarmGrid"
+        }
+      ]
+    },
+    "faq": {
+      "components": [
+        {
+          "key": "FaqPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "Faq",
+          "component": "Faq"
+        }
+      ]
+    },
+    "gallery": {
+      "components": [
+        {
+          "key": "GalleryPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "Gallery",
+          "component": "Gallery"
+        }
+      ]
+    },
+    "harvest-calendar": {
+      "components": [
+        {
+          "key": "TimetablePage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "TimetablePage",
+          "component": "FarmGrid"
+        }
+      ]
+    },
+    "privacy-policy": {
+      "components": [
+        {
+          "key": "PrivacyPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "PrivacyPage",
+          "component": "LegalSection"
+        }
+      ]
+    },
+    "resources": {
+      "components": [
+        {
+          "key": "AgricultureGuides",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "AgricultureGuides",
+          "component": "FarmingGuidesSection"
+        }
+      ]
+    },
+    "sitemap": {
+      "components": [
+        {
+          "key": "SitemapPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "SitemapPage",
+          "component": "SitemapSection"
+        }
+      ]
+    },
+    "soil-testing": {
+      "components": [
+        {
+          "key": "AgricultureSoilTesting",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "AgricultureSoilTesting",
+          "component": "SoilTestingSection"
+        }
+      ]
+    },
+    "team": {
+      "components": [
+        {
+          "key": "TrainersPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "FarmTeam",
+          "component": "FarmTeam"
+        }
+      ]
+    },
+    "team/[id]": {
+      "components": [
+        {
+          "key": "TrainersPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "TrainersPage",
+          "component": "TeamDetail"
+        }
+      ]
+    },
+    "terms": {
+      "components": [
+        {
+          "key": "TermsPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "TermsPage",
+          "component": "LegalSection"
+        }
+      ]
+    },
+    "thank-you": {
+      "components": [
+        {
+          "key": "ThankYouPage",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "ThankYouPage",
+          "component": "ThankYouSection"
+        }
+      ]
+    },
+    "wholesale": {
+      "components": [
+        {
+          "key": "AgricultureWholesale",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "AgricultureWholesale",
+          "component": "WholesaleSection"
+        }
+      ]
+    },
+    "workshops": {
+      "components": [
+        {
+          "key": "AgricultureWorkshops",
+          "component": "Breadcrumb"
+        },
+        {
+          "key": "AgricultureWorkshops",
+          "component": "WorkshopsSection"
+        }
+      ]
+    }
+  }
+}
